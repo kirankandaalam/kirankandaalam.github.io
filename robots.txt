@@ -1,0 +1,19 @@
+User-Agent: *
+Allow: /
+
+User-Agent: GPTBot
+User-Agent: ClaudeBot
+User-Agent: anthropic-ai
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: CCBot
+User-Agent: Bytespider
+User-Agent: meta-externalagent
+User-Agent: Amazonbot
+User-Agent: cohere-ai
+User-Agent: Diffbot
+User-Agent: ImagesiftBot
+User-Agent: Omgilibot
+Disallow: /
+
+Sitemap: https://kirankandaalam.github.io/sitemap.xml
